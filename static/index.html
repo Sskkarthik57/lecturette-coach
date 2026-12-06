@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lecturette Coach</title>
+<script>
+  (function () {
+    var t = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<!-- shared gradients for SVG charts and rings -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gDel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+    <linearGradient id="gCon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c084fc"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+    <linearGradient id="gHero" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6366f1"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+    <linearGradient id="gPri" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#818cf8"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+    <linearGradient id="gPink" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f9a8d4"/><stop offset="1" stop-color="#db2777"/></linearGradient>
+    <linearGradient id="gRingPrep" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+    <linearGradient id="gRingSpeak" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb7185"/><stop offset="1" stop-color="#db2777"/></linearGradient>
+    <linearGradient id="gRingWarn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde047"/><stop offset="1" stop-color="#f97316"/></linearGradient>
+    <linearGradient id="gAreaPri" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6366f1" stop-opacity=".32"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></linearGradient>
+    <linearGradient id="gAreaDel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06b6d4" stop-opacity=".35"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+</svg>
+
+<header>
+  <div class="brand">
+    <div class="logo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg></div>
+    Lecturette Coach
+  </div>
+  <nav>
+    <button data-view="home" class="active">Practice</button>
+    <button data-view="learn">Learn</button>
+    <button data-view="achievements">Achievements</button>
+    <button data-view="progress">Progress</button>
+    <button data-view="records">Records</button>
+  </nav>
+  <div class="header-right">
+    <div id="health"></div>
+    <div class="rank-pill" id="rankPill" title="Your rank and achievements" onclick="go('achievements')"></div>
+    <button class="theme-btn" id="themeBtn" title="Switch light / dark mode" aria-label="Switch light or dark mode"></button>
+  </div>
+</header>
+
+<main>
+  <!-- HOME -->
+  <section id="home">
+    <!-- status band: greeting + rank, goal, streak, last score -->
+    <div class="status-band anim">
+      <div class="sb-greet"><h1 id="greet">Welcome!</h1><div class="sb-sub" id="greetSub">Ready for today's lecturette?</div></div>
+      <div class="sb-items">
+        <div id="rankBlock" class="sb-item sb-rank" onclick="go('achievements')" title="Open achievements"></div>
+        <div id="goalCard" class="sb-item sb-goal"></div>
+        <div id="homeKpis" class="sb-stats"></div>
+      </div>
+    </div>
+
+    <!-- start card: three clear steps -->
+    <div class="card start-card anim" style="animation-delay:.05s">
+      <div class="sc-row">
+        <div class="sc-lbl"><span class="sn">1</span>Mode</div>
+        <div class="sc-body">
+          <div class="mtabs" role="radiogroup" aria-label="Practice mode">
+            <button class="mtab selected" data-mode="lecturette" role="radio">
+              <span class="mic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+              <span><b>Lecturette</b><small>Prep, then one speech</small></span>
+            </button>
+            <button class="mtab" data-mode="rapid" role="radio">
+              <span class="mic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+              <span><b>Rapid fire</b><small>Short topics, back to back</small></span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="sc-row">
+        <div class="sc-lbl"><span class="sn">2</span>Topic area</div>
+        <div class="sc-body"><div class="chips" id="cats" role="radiogroup" aria-label="Topic area"></div></div>
+      </div>
+
+      <div class="sc-row">
+        <div class="sc-lbl"><span class="sn">3</span>Timing</div>
+        <div class="sc-body sc-go">
+          <div id="set-lecturette" class="fld-group">
+            <label class="fld">Preparation
+              <select id="prep"><option value="30">30 sec</option><option value="60">1 min</option><option value="120" selected>2 min</option><option value="180">3 min</option></select>
+            </label>
+            <label class="fld">Speaking
+              <select id="speak"><option value="120">2 min</option><option value="180" selected>3 min</option><option value="240">4 min</option></select>
+            </label>
+          </div>
+          <div id="set-rapid" class="fld-group hidden">
+            <label class="fld">Rounds
+              <select id="rounds"><option value="3">3</option><option value="5" selected>5</option><option value="8">8</option></select>
+            </label>
+            <label class="fld">Prep / round
+              <select id="rprep"><option value="5">5 sec</option><option value="10" selected>10 sec</option><option value="15">15 sec</option><option value="30">30 sec</option></select>
+            </label>
+            <label class="fld">Speak / round
+              <select id="rspeak"><option value="45">45 sec</option><option value="60" selected>1 min</option><option value="90">1.5 min</option></select>
+            </label>
+          </div>
+          <details class="more">
+            <summary title="More options">Options</summary>
+            <div class="toggles">
+              <label class="toggle"><input type="checkbox" id="tts" checked> Read the topic aloud</label>
+              <label class="toggle"><input type="checkbox" id="bells" checked> Warning bell before time ends</label>
+              <label class="toggle"><input type="checkbox" id="cues" checked> Structure guide while speaking</label>
+            </div>
+          </details>
+          <div class="sc-start">
+            <button class="btn big" id="startBtn">Get my topic</button>
+            <div class="est" id="estNote"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid2 anim" style="animation-delay:.08s">
+      <div class="card accent" style="--accent-g:var(--g-amber)">
+        <div class="card-head"><div class="card-title"><div class="chip-ic" style="background:var(--g-amber)"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div><h2>Today's focus</h2></div><span class="note">your 3 weakest skills</span></div>
+        <div id="focusList"><div class="note">Complete a session and your weakest skills will appear here, with a drill for each.</div></div>
+      </div>
+      <div class="card accent" style="--accent-g:var(--g-violet)">
+        <div class="card-head"><div class="card-title"><div class="chip-ic" style="background:var(--g-violet)">★</div><h2>Next badges to earn</h2></div>
+          <button class="btn ghost small" onclick="go('achievements')">All achievements →</button></div>
+        <div class="badges" id="badges"></div>
+        <div class="note" id="badgeCount" style="margin-top:10px"></div>
+      </div>
+    </div>
+
+    <div class="card accent anim" style="--accent-g:var(--g-cyan);animation-delay:.12s" id="calCard"></div>
+  </section>
+
+  <!-- PRACTICE -->
+  <section id="practice" class="hidden">
+    <div class="round-label" id="roundLabel"></div>
+    <div class="phase-pills"><span class="pill" id="pillTopic">TOPIC</span><span class="pill" id="pillPrep">PREPARE</span><span class="pill" id="pillSpeak">SPEAK</span></div>
+    <div class="topic-card"><div class="topic-big" id="topicText"></div><div class="topic-cat" id="topicCat"></div></div>
+    <div class="ring-wrap" id="ring">
+      <svg viewBox="0 0 120 120"><circle class="ring-bg" cx="60" cy="60" r="54" fill="none" stroke-width="7"/>
+        <circle class="ring-fg" id="ringFg" cx="60" cy="60" r="54" fill="none" stroke-width="7" stroke-linecap="round" stroke-dasharray="339.3" stroke-dashoffset="0"/></svg>
+      <div class="ring-center"><div class="timer" id="timer">2:00</div><div class="timer-sub" id="timerSub">remaining</div></div>
+    </div>
+    <div class="cue-bar hidden" id="cueBar"></div>
+    <div class="nudge" id="nudge"></div>
+    <canvas id="wave" width="840" height="140" aria-label="Live voice level"></canvas>
+    <textarea id="notes" placeholder="Jot down your points: opening line, 3 key points, a fact, a conclusion..."></textarea>
+    <div class="practice-actions">
+      <button class="btn ghost hidden" id="factBtn">Fact card</button>
+      <button class="btn" id="skipPrep">Start speaking now</button>
+      <button class="btn speak hidden" id="finishBtn">Finish speech</button>
+      <button class="btn ghost" id="cancelBtn">Cancel</button>
+    </div>
+  </section>
+
+  <!-- RAPID SUMMARY -->
+  <section id="rapid" class="hidden">
+    <h1>Rapid fire results</h1>
+    <p class="sub">Each round is analysed one after another. Click a round to open its full report.</p>
+    <div class="card accent"><div id="rapidProg"></div><table id="rapidTable"></table></div>
+    <button class="btn ghost" onclick="go('home')">Back to practice</button>
+  </section>
+
+  <section id="report" class="hidden"></section>
+  <section id="learn" class="hidden"></section>
+  <section id="achievements" class="hidden"></section>
+  <section id="progress" class="hidden"></section>
+  <section id="records" class="hidden"></section>
+</main>
+
+<dialog id="factDlg" class="fact-dlg"><div id="factBody"></div></dialog>
+
+<script src="charts.js"></script>
+<script src="app.js"></script>
+<script src="report.js"></script>
+<script src="records.js"></script>
+<script src="learn.js"></script>
+<script src="progress.js"></script>
+</body>
+</html>

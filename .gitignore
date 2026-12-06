@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Personal practice data: recordings, scores, records, speed stats. Never publish.
+data/
+
+# Share package built by "Make Share Zip.bat"
+*.zip
+
+# Secrets, just in case
+.env
+*.env
+
+# Editors / OS
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+desktop.ini
+*.log

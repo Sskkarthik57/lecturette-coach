@@ -1,0 +1,32 @@
+LECTURETTE COACH - HOW TO INSTALL
+=================================
+
+A free practice app for the AFSB/SSB Lecturette. You get a topic, prepare, speak,
+and get a scored report on your delivery and content. Everything runs on your own
+PC: no account, no internet needed after setup, and your recordings stay private.
+
+WHAT YOU NEED
+- A Windows 10 or 11 laptop/PC (64-bit) with 8 GB of memory or more
+- About 10 GB of free space on drive C:
+- Internet for the one-time setup (it downloads about 4 GB)
+- A microphone, and Chrome or Edge
+
+INSTALL (one time, 15-30 minutes)
+1. Right-click "Lecturette Coach.zip" and choose "Extract All...".
+   Extract it somewhere permanent, such as your Documents folder.
+2. Open the extracted "Lecturette Coach" folder and double-click
+   "Install Lecturette Coach.bat".
+3. If Windows shows "Windows protected your PC", click "More info", then "Run anyway".
+4. Wait until the window says "Setup complete!". The app then opens in your browser.
+
+USE IT
+- Double-click the "Lecturette Coach" icon on your desktop.
+- Keep the black window open while you practise. Allow the microphone when asked.
+- After each speech the AI report takes a few minutes on a normal laptop.
+
+IF SOMETHING GOES WRONG
+- If setup stops with a red message, fix what it says (usually the internet
+  connection or disk space) and run "Install Lecturette Coach.bat" again.
+  It continues where it stopped.
+- Do not move or rename the folder after installing. If you do, run the installer again.
+- More details are in README.md.

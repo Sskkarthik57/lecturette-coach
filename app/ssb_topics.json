@@ -1,0 +1,2887 @@
+{
+ "sources": [
+  {
+   "title": "SSBCrack - 100 Lecturette Topics For SSB Interview 2026 (board-tagged, candidate reported)",
+   "url": "https://www.ssbcrack.com/2025/02/100-top-lecturette-topics-for-ssb-pdf.html"
+  },
+  {
+   "title": "SSBCrack - Lecturette Topics for SSB Interview (board-tagged table, updated Jan 2026)",
+   "url": "https://www.ssbcrack.com/2025/02/lecturette-topics-for-ssb-interview-2.html"
+  },
+  {
+   "title": "SSBCrack - 140 Latest Original Lecturette Topics Asked In SSB Interview (2023, board-tagged)",
+   "url": "https://www.ssbcrack.com/?p=24667"
+  },
+  {
+   "title": "SSBCrackExams - 150 Latest Lecturette Topics For SSB Interview 2025",
+   "url": "https://ssbcrackexams.com/latest-lecturette-topics/"
+  },
+  {
+   "title": "Defence Direct Education - Recent Topics asked in the SSB Lecturette (by board, updated 2022)",
+   "url": "https://defencedirecteducation.com/?p=3540"
+  },
+  {
+   "title": "DefenceGuru - Lecturette Topics for SSB 2025 (Recent Lecture Topics 2025)",
+   "url": "https://www.defenceguru.co.in/ssb-preparation/lecturette-topics-for-ssb-2025"
+  },
+  {
+   "title": "Military Choice - 30 Most Recently Asked SSB Lecturette Topics (2026)",
+   "url": "https://military-choice.blogspot.com/2021/01/recently-asked-ssb-lecturette-topics.html"
+  },
+  {
+   "title": "Military Choice - WAT words, Lecturette, GD topics asked at SSB (May 2025)",
+   "url": "https://military-choice.blogspot.com/2024/12/-wat-words-lecturette-gd-topics-ssb-interview-questions.html"
+  },
+  {
+   "title": "DefenceGuru - 50 Most Expected Lecturette Topics for SSB in 2025",
+   "url": "https://www.defenceguru.co.in/ssb-preparation/50-most-expected-lecturette-topics-for-ssb-in-2025"
+  },
+  {
+   "title": "DefenceGuru - Recent Lecturette Topics Asked in SSB Interview",
+   "url": "https://www.defenceguru.co.in/ssb-preparation/recent-lecturette-topics-asked-in-ssb-interview"
+  },
+  {
+   "title": "DefenceGuru - Lecturette Topics for SSB Interview 2024",
+   "url": "https://defenceguru.co.in/ssb-preparation/lecturette-topics-for-ssb-interview-2024"
+  },
+  {
+   "title": "Adda247 - 100 Latest Lecturette Topics for SSB Interview 2024",
+   "url": "https://adda247.com/defence-jobs/latest-topics-for-lecturette-in-ssb-interview"
+  },
+  {
+   "title": "Cavalier - Latest Lecturette Topics 2026",
+   "url": "https://www.cavalier.in/lecturette-topics-2026"
+  },
+  {
+   "title": "NCA Academy - SSB Lecturette Topics 2026: 125+ Topics with Key Points",
+   "url": "https://ncaacademy.com/ssb-lecturette-topics-2026-150-topics-with-tips/"
+  },
+  {
+   "title": "SSBCrackExams - 500 Latest Lecturette Topics For SSB Interview 2026",
+   "url": "https://ssbcrackexams.com/latest-lecturette-topics-for-ssb-interview-updated/"
+  },
+  {
+   "title": "Telegram SSB General Discussion - Lecturette topics compilation",
+   "url": "https://t.me/s/ssbgeneraldiscussion/19993"
+  },
+  {
+   "title": "Warriors Defence Academy - Latest Lecturette Topics for SSB 2025",
+   "url": "https://warriorsdefenceacademy.com/?p=14547"
+  },
+  {
+   "title": "BYJU'S - Lecturette Topics for SSB Interview",
+   "url": "https://byjus.com/govt-exams/lecturette-topics-for-ssb-interview"
+  }
+ ],
+ "topics": [
+  {
+   "topic": "Agnipath Scheme",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    8,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "topic": "Women in Armed Forces",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    8,
+    11,
+    13,
+    16
+   ]
+  },
+  {
+   "topic": "Women in Combat Roles",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    12
+   ]
+  },
+  {
+   "topic": "Modernisation of Armed Forces",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    11,
+    13
+   ]
+  },
+  {
+   "topic": "AFSPA",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    13,
+    14,
+    17
+   ]
+  },
+  {
+   "topic": "Terrorism",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    13,
+    17
+   ]
+  },
+  {
+   "topic": "Cross-Border Terrorism",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    8
+   ]
+  },
+  {
+   "topic": "Global Terrorism & ISIS",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    13,
+    17
+   ]
+  },
+  {
+   "topic": "Defence Indigenisation & Atmanirbhar Bharat",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    5,
+    11,
+    12,
+    13,
+    14,
+    16
+   ]
+  },
+  {
+   "topic": "FDI in Defence",
+   "category": "Defence & Security",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "topic": "Defence Budget",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8,
+    9,
+    13,
+    15
+   ]
+  },
+  {
+   "topic": "Defence Exports",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "topic": "BrahMos Missile",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "topic": "DRDO",
+   "category": "Defence & Security",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Nuclear Weapons & Nuclear Doctrine",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    13
+   ]
+  },
+  {
+   "topic": "Nuclear Proliferation",
+   "category": "Defence & Security",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Naxalism",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    9,
+    13
+   ]
+  },
+  {
+   "topic": "Cyber Security",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    13,
+    16
+   ]
+  },
+  {
+   "topic": "Cyber Warfare",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    8,
+    11
+   ]
+  },
+  {
+   "topic": "AI in Warfare",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    8,
+    12,
+    13,
+    16
+   ]
+  },
+  {
+   "topic": "Drone Warfare",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    6,
+    8,
+    12,
+    13
+   ]
+  },
+  {
+   "topic": "Air Defence Systems",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    6,
+    14
+   ]
+  },
+  {
+   "topic": "Integrated Theatre Commands",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    8,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "Chief of Defence Staff (CDS)",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    11,
+    14
+   ]
+  },
+  {
+   "topic": "Changing Nature of Warfare",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    8,
+    12
+   ]
+  },
+  {
+   "topic": "Space Defence",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    12,
+    13
+   ]
+  },
+  {
+   "topic": "Compulsory Military Training",
+   "category": "Defence & Security",
+   "frequent": false,
+   "sources": [
+    0,
+    1
+   ]
+  },
+  {
+   "topic": "Training in Armed Forces",
+   "category": "Defence & Security",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "topic": "Coastal Security",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    17
+   ]
+  },
+  {
+   "topic": "Maritime Security",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    14,
+    15
+   ]
+  },
+  {
+   "topic": "Strategic Importance of Indian Ocean",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    12
+   ]
+  },
+  {
+   "topic": "Manipur Crisis",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    8,
+    11,
+    15
+   ]
+  },
+  {
+   "topic": "Kashmir Issue",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    9,
+    11
+   ]
+  },
+  {
+   "topic": "Siachen Glacier",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    11,
+    17
+   ]
+  },
+  {
+   "topic": "Line of Actual Control (LAC)",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    6,
+    12,
+    13
+   ]
+  },
+  {
+   "topic": "Surgical Strikes",
+   "category": "Defence & Security",
+   "frequent": false,
+   "sources": [
+    13
+   ]
+  },
+  {
+   "topic": "Operation Sindoor",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    7
+   ]
+  },
+  {
+   "topic": "INS Vikrant & Aircraft Carriers",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    11,
+    13
+   ]
+  },
+  {
+   "topic": "Disaster Management & NDRF",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    9,
+    14
+   ]
+  },
+  {
+   "topic": "Radicalisation & Religious Fundamentalism",
+   "category": "Defence & Security",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    11
+   ]
+  },
+  {
+   "topic": "Police Reforms & Duties",
+   "category": "Defence & Security",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "One Nation One Election",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    6,
+    8,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "topic": "Uniform Civil Code",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    7,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "topic": "Reservation System",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    13,
+    15
+   ]
+  },
+  {
+   "topic": "Election Commission of India",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    10,
+    11
+   ]
+  },
+  {
+   "topic": "Electoral Reforms",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "Criminalisation of Politics",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    15
+   ]
+  },
+  {
+   "topic": "Dynastic Politics",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Coalition Politics",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    11
+   ]
+  },
+  {
+   "topic": "Indian Democracy",
+   "category": "National & Current Affairs",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "topic": "Judicial Reforms & Pendency",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    5,
+    11,
+    13
+   ]
+  },
+  {
+   "topic": "Justice Delayed is Justice Denied",
+   "category": "National & Current Affairs",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Supreme Court of India",
+   "category": "National & Current Affairs",
+   "frequent": false,
+   "sources": [
+    0,
+    1
+   ]
+  },
+  {
+   "topic": "Fundamental Rights",
+   "category": "National & Current Affairs",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Fundamental Duties",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    6
+   ]
+  },
+  {
+   "topic": "Media: Fourth Pillar of Democracy",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    5,
+    8,
+    9,
+    13,
+    17
+   ]
+  },
+  {
+   "topic": "Paid Media",
+   "category": "National & Current Affairs",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "E-Governance",
+   "category": "National & Current Affairs",
+   "frequent": false,
+   "sources": [
+    0,
+    1
+   ]
+  },
+  {
+   "topic": "Digital India",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    8,
+    12,
+    13
+   ]
+  },
+  {
+   "topic": "Swachh Bharat Abhiyan",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    13
+   ]
+  },
+  {
+   "topic": "Beti Bachao Beti Padhao",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    6
+   ]
+  },
+  {
+   "topic": "Aadhaar",
+   "category": "National & Current Affairs",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "topic": "CAA and NRC",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    9,
+    11
+   ]
+  },
+  {
+   "topic": "Article 370",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    9,
+    15,
+    17
+   ]
+  },
+  {
+   "topic": "National Integration",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    12
+   ]
+  },
+  {
+   "topic": "Division of States",
+   "category": "National & Current Affairs",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Secularism",
+   "category": "National & Current Affairs",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Communal Harmony",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    13,
+    15
+   ]
+  },
+  {
+   "topic": "Caste Census",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    14,
+    15
+   ]
+  },
+  {
+   "topic": "Government Welfare Schemes",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    9,
+    17
+   ]
+  },
+  {
+   "topic": "Student Politics",
+   "category": "National & Current Affairs",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Politics and Religion",
+   "category": "National & Current Affairs",
+   "frequent": false,
+   "sources": [
+    0,
+    1
+   ]
+  },
+  {
+   "topic": "Corruption in India",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    13
+   ]
+  },
+  {
+   "topic": "Smart Cities Mission",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "Union Budget",
+   "category": "National & Current Affairs",
+   "frequent": true,
+   "sources": [
+    6
+   ]
+  },
+  {
+   "topic": "Women Empowerment",
+   "category": "Social Issues",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    11
+   ]
+  },
+  {
+   "topic": "Gender Equality",
+   "category": "Social Issues",
+   "frequent": true,
+   "sources": [
+    8,
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "Dowry System",
+   "category": "Social Issues",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    17
+   ]
+  },
+  {
+   "topic": "Honour Killing",
+   "category": "Social Issues",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "topic": "Child Labour",
+   "category": "Social Issues",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    11,
+    13,
+    17
+   ]
+  },
+  {
+   "topic": "Child Marriage",
+   "category": "Social Issues",
+   "frequent": false,
+   "sources": [
+    13
+   ]
+  },
+  {
+   "topic": "Juvenile Crime",
+   "category": "Social Issues",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "topic": "Sex Education",
+   "category": "Social Issues",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    11,
+    16
+   ]
+  },
+  {
+   "topic": "Capital Punishment",
+   "category": "Social Issues",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "topic": "Euthanasia (Mercy Killing)",
+   "category": "Social Issues",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    11
+   ]
+  },
+  {
+   "topic": "Organ Donation",
+   "category": "Social Issues",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    13
+   ]
+  },
+  {
+   "topic": "Organ Trafficking",
+   "category": "Social Issues",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Senior Citizens",
+   "category": "Social Issues",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    13
+   ]
+  },
+  {
+   "topic": "Role of NGOs",
+   "category": "Social Issues",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "topic": "Human Rights",
+   "category": "Social Issues",
+   "frequent": false,
+   "sources": [
+    0,
+    1
+   ]
+  },
+  {
+   "topic": "LGBTQ Rights",
+   "category": "Social Issues",
+   "frequent": true,
+   "sources": [
+    8,
+    14,
+    15
+   ]
+  },
+  {
+   "topic": "Population: Asset or Liability",
+   "category": "Social Issues",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    13
+   ]
+  },
+  {
+   "topic": "Family Planning",
+   "category": "Social Issues",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Poverty in India",
+   "category": "Social Issues",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Drug Abuse",
+   "category": "Social Issues",
+   "frequent": true,
+   "sources": [
+    8,
+    13
+   ]
+  },
+  {
+   "topic": "Impact of Social Media",
+   "category": "Social Issues",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    11,
+    13,
+    14,
+    16
+   ]
+  },
+  {
+   "topic": "Cyber Bullying",
+   "category": "Social Issues",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Influence of Western Culture",
+   "category": "Social Issues",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Love vs Arranged Marriage",
+   "category": "Social Issues",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Gambling & Online Gaming",
+   "category": "Social Issues",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    13
+   ]
+  },
+  {
+   "topic": "Impact of Television",
+   "category": "Social Issues",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Impact of Cinema on Youth",
+   "category": "Social Issues",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    13
+   ]
+  },
+  {
+   "topic": "Illiteracy",
+   "category": "Social Issues",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Road Safety",
+   "category": "Social Issues",
+   "frequent": false,
+   "sources": [
+    13
+   ]
+  },
+  {
+   "topic": "Healthcare in India",
+   "category": "Social Issues",
+   "frequent": true,
+   "sources": [
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "Medical Tourism",
+   "category": "Social Issues",
+   "frequent": true,
+   "sources": [
+    5,
+    11
+   ]
+  },
+  {
+   "topic": "Junk Food",
+   "category": "Social Issues",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Consumerism",
+   "category": "Social Issues",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    11,
+    16
+   ]
+  },
+  {
+   "topic": "ISRO & India's Space Programme",
+   "category": "Science & Technology",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    11,
+    13,
+    15,
+    17
+   ]
+  },
+  {
+   "topic": "ISRO vs NASA",
+   "category": "Science & Technology",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "topic": "Space Exploration",
+   "category": "Science & Technology",
+   "frequent": true,
+   "sources": [
+    12,
+    14,
+    16
+   ]
+  },
+  {
+   "topic": "Artificial Intelligence",
+   "category": "Science & Technology",
+   "frequent": true,
+   "sources": [
+    12,
+    13,
+    14,
+    16
+   ]
+  },
+  {
+   "topic": "AI in Education",
+   "category": "Science & Technology",
+   "frequent": true,
+   "sources": [
+    6
+   ]
+  },
+  {
+   "topic": "5G in India",
+   "category": "Science & Technology",
+   "frequent": true,
+   "sources": [
+    11,
+    13,
+    17
+   ]
+  },
+  {
+   "topic": "Evolution of Telecommunication",
+   "category": "Science & Technology",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Mobile Phones",
+   "category": "Science & Technology",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "topic": "Technology: Boon or Bane",
+   "category": "Science & Technology",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    8
+   ]
+  },
+  {
+   "topic": "Cyber Crime",
+   "category": "Science & Technology",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    10,
+    11
+   ]
+  },
+  {
+   "topic": "Ethical Hacking",
+   "category": "Science & Technology",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Right to Privacy & Data Protection",
+   "category": "Science & Technology",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "Deepfakes & Misinformation",
+   "category": "Science & Technology",
+   "frequent": true,
+   "sources": [
+    12,
+    13
+   ]
+  },
+  {
+   "topic": "Electric Vehicles",
+   "category": "Science & Technology",
+   "frequent": true,
+   "sources": [
+    12,
+    13,
+    14,
+    17
+   ]
+  },
+  {
+   "topic": "Semiconductors",
+   "category": "Science & Technology",
+   "frequent": true,
+   "sources": [
+    12,
+    13
+   ]
+  },
+  {
+   "topic": "Biotechnology",
+   "category": "Science & Technology",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "GM Food",
+   "category": "Science & Technology",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Nuclear Energy",
+   "category": "Science & Technology",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    9,
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "Nuclear Waste Disposal",
+   "category": "Science & Technology",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Quantum Computing",
+   "category": "Science & Technology",
+   "frequent": true,
+   "sources": [
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "Robotics",
+   "category": "Science & Technology",
+   "frequent": true,
+   "sources": [
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "Genetic Engineering & Ethics",
+   "category": "Science & Technology",
+   "frequent": true,
+   "sources": [
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "Autonomous Vehicles",
+   "category": "Science & Technology",
+   "frequent": true,
+   "sources": [
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "Work From Home vs Office",
+   "category": "Science & Technology",
+   "frequent": true,
+   "sources": [
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "R&D in India",
+   "category": "Science & Technology",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Medical Science",
+   "category": "Science & Technology",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "New Technologies in India",
+   "category": "Science & Technology",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Technology in Agriculture",
+   "category": "Science & Technology",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    9
+   ]
+  },
+  {
+   "topic": "IT & BPO Industry",
+   "category": "Science & Technology",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Indian Economy",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    11,
+    17
+   ]
+  },
+  {
+   "topic": "$5 Trillion Economy",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    7,
+    12,
+    13
+   ]
+  },
+  {
+   "topic": "GDP Growth",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    13
+   ]
+  },
+  {
+   "topic": "GST",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    13
+   ]
+  },
+  {
+   "topic": "Tax Reforms",
+   "category": "Economy & Development",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "topic": "Startup India",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    8,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "topic": "Gig Economy",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    12,
+    14
+   ]
+  },
+  {
+   "topic": "E-Commerce",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    5,
+    11,
+    16
+   ]
+  },
+  {
+   "topic": "UPI & Digital Payments",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "Cryptocurrency",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    11,
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "Make in India",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    9,
+    11,
+    13
+   ]
+  },
+  {
+   "topic": "MNCs in India",
+   "category": "Economy & Development",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Globalisation",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    9,
+    14
+   ]
+  },
+  {
+   "topic": "Privatisation",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "Falling Rupee vs Dollar",
+   "category": "Economy & Development",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "topic": "Inflation",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    9,
+    17
+   ]
+  },
+  {
+   "topic": "Unemployment",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    13,
+    17
+   ]
+  },
+  {
+   "topic": "Rural Development",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    13
+   ]
+  },
+  {
+   "topic": "Agriculture & Farmers' Issues",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    9,
+    11,
+    13
+   ]
+  },
+  {
+   "topic": "Minimum Support Price (MSP)",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    6
+   ]
+  },
+  {
+   "topic": "Food Security",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    6,
+    13
+   ]
+  },
+  {
+   "topic": "Organic Farming",
+   "category": "Economy & Development",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Subsidies",
+   "category": "Economy & Development",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Industrialisation",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    9,
+    11
+   ]
+  },
+  {
+   "topic": "Tourism in India",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    13
+   ]
+  },
+  {
+   "topic": "World Trade Organization (WTO)",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "topic": "IMF",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    7
+   ]
+  },
+  {
+   "topic": "Blue Economy",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    11,
+    13
+   ]
+  },
+  {
+   "topic": "Infrastructure Development",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "Financial Literacy",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    11,
+    14
+   ]
+  },
+  {
+   "topic": "Impact of Chinese Goods",
+   "category": "Economy & Development",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Energy Security",
+   "category": "Economy & Development",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    9,
+    11,
+    12
+   ]
+  },
+  {
+   "topic": "Metro Rail & Bullet Trains",
+   "category": "Economy & Development",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "topic": "Global Warming & Climate Change",
+   "category": "Environment",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    12,
+    13,
+    14,
+    16
+   ]
+  },
+  {
+   "topic": "Air Pollution",
+   "category": "Environment",
+   "frequent": true,
+   "sources": [
+    6,
+    11
+   ]
+  },
+  {
+   "topic": "Renewable Energy",
+   "category": "Environment",
+   "frequent": true,
+   "sources": [
+    6,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "Water Scarcity",
+   "category": "Environment",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    12,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "topic": "Plastic Pollution",
+   "category": "Environment",
+   "frequent": false,
+   "sources": [
+    14
+   ]
+  },
+  {
+   "topic": "Deforestation",
+   "category": "Environment",
+   "frequent": false,
+   "sources": [
+    14
+   ]
+  },
+  {
+   "topic": "Floods & Extreme Weather",
+   "category": "Environment",
+   "frequent": true,
+   "sources": [
+    12,
+    15
+   ]
+  },
+  {
+   "topic": "Climate Justice",
+   "category": "Environment",
+   "frequent": true,
+   "sources": [
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "Bio-Fertilisers",
+   "category": "Environment",
+   "frequent": true,
+   "sources": [
+    11,
+    16
+   ]
+  },
+  {
+   "topic": "India-China Relations",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    6,
+    8,
+    9,
+    11,
+    12
+   ]
+  },
+  {
+   "topic": "China's Rise as a Superpower",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    11,
+    17
+   ]
+  },
+  {
+   "topic": "India-Pakistan Relations",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    5,
+    9,
+    13
+   ]
+  },
+  {
+   "topic": "Internal Situation of Pakistan",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    5,
+    9,
+    14
+   ]
+  },
+  {
+   "topic": "CPEC",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    11,
+    14
+   ]
+  },
+  {
+   "topic": "Belt and Road Initiative",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    13,
+    15
+   ]
+  },
+  {
+   "topic": "South China Sea Dispute",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    9,
+    14,
+    15
+   ]
+  },
+  {
+   "topic": "India-Sri Lanka Relations",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    11,
+    14
+   ]
+  },
+  {
+   "topic": "India-Myanmar Relations",
+   "category": "International Relations",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "India-Bangladesh Relations",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    6
+   ]
+  },
+  {
+   "topic": "India-Maldives Relations",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    11,
+    15
+   ]
+  },
+  {
+   "topic": "India-Afghanistan & the Taliban",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    11,
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "India and Its Neighbours",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    5,
+    9,
+    12
+   ]
+  },
+  {
+   "topic": "India-US Relations",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    9,
+    13
+   ]
+  },
+  {
+   "topic": "US-China Rivalry",
+   "category": "International Relations",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "India-Russia Relations",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "topic": "India-Japan Relations",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    11,
+    13
+   ]
+  },
+  {
+   "topic": "India-UAE Relations",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    6
+   ]
+  },
+  {
+   "topic": "India-Canada Relations",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    10,
+    15
+   ]
+  },
+  {
+   "topic": "India's Foreign Policy",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    6,
+    11
+   ]
+  },
+  {
+   "topic": "Russia-Ukraine War",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    6,
+    8,
+    11,
+    13,
+    14,
+    16
+   ]
+  },
+  {
+   "topic": "Israel-Palestine Conflict",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    6,
+    8,
+    11,
+    15
+   ]
+  },
+  {
+   "topic": "West Asia Crisis",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    6,
+    13,
+    15
+   ]
+  },
+  {
+   "topic": "Role of the United Nations",
+   "category": "International Relations",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "topic": "UNSC Reforms",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    12,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "topic": "G20",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    8,
+    11,
+    13,
+    14,
+    16,
+    17
+   ]
+  },
+  {
+   "topic": "BRICS",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    8,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "topic": "QUAD",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "Indo-Pacific Strategy",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    12,
+    13,
+    16
+   ]
+  },
+  {
+   "topic": "NATO",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    6,
+    8,
+    14
+   ]
+  },
+  {
+   "topic": "SAARC",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    5,
+    14
+   ]
+  },
+  {
+   "topic": "SCO",
+   "category": "International Relations",
+   "frequent": false,
+   "sources": [
+    11
+   ]
+  },
+  {
+   "topic": "AUKUS",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    11,
+    14
+   ]
+  },
+  {
+   "topic": "Nuclear Suppliers Group",
+   "category": "International Relations",
+   "frequent": false,
+   "sources": [
+    0,
+    1
+   ]
+  },
+  {
+   "topic": "International Organisations",
+   "category": "International Relations",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "India's Role in World Forums",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    12
+   ]
+  },
+  {
+   "topic": "Indus Waters Treaty",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    7,
+    9,
+    17
+   ]
+  },
+  {
+   "topic": "Refugee Crisis",
+   "category": "International Relations",
+   "frequent": true,
+   "sources": [
+    11,
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "Sports in India",
+   "category": "Sports, Culture & Personalities",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    12,
+    13
+   ]
+  },
+  {
+   "topic": "Cricket in India",
+   "category": "Sports, Culture & Personalities",
+   "frequent": false,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Doping in Sports",
+   "category": "Sports, Culture & Personalities",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Sponsorship in Sports",
+   "category": "Sports, Culture & Personalities",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "topic": "Khelo India & Fit India",
+   "category": "Sports, Culture & Personalities",
+   "frequent": true,
+   "sources": [
+    4,
+    14
+   ]
+  },
+  {
+   "topic": "Yoga",
+   "category": "Sports, Culture & Personalities",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    11
+   ]
+  },
+  {
+   "topic": "Physical Fitness",
+   "category": "Sports, Culture & Personalities",
+   "frequent": true,
+   "sources": [
+    12,
+    13
+   ]
+  },
+  {
+   "topic": "My Favourite Sportsperson",
+   "category": "Sports, Culture & Personalities",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    11
+   ]
+  },
+  {
+   "topic": "Contribution of Mahatma Gandhi",
+   "category": "Sports, Culture & Personalities",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "My Favourite Actor",
+   "category": "Sports, Culture & Personalities",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "National Education Policy",
+   "category": "Education & Youth",
+   "frequent": true,
+   "sources": [
+    8,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "topic": "Higher Education in India",
+   "category": "Education & Youth",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Privatisation of Education",
+   "category": "Education & Youth",
+   "frequent": false,
+   "sources": [
+    0,
+    1
+   ]
+  },
+  {
+   "topic": "Indian vs Foreign Education",
+   "category": "Education & Youth",
+   "frequent": false,
+   "sources": [
+    8,
+    9
+   ]
+  },
+  {
+   "topic": "Western vs Traditional Education",
+   "category": "Education & Youth",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Online & Distance Education",
+   "category": "Education & Youth",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    13,
+    14,
+    17
+   ]
+  },
+  {
+   "topic": "Right to Education",
+   "category": "Education & Youth",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Boarding School",
+   "category": "Education & Youth",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "topic": "Youth in Nation Building",
+   "category": "Education & Youth",
+   "frequent": true,
+   "sources": [
+    8,
+    12,
+    13
+   ]
+  },
+  {
+   "topic": "Skilling Youth",
+   "category": "Education & Youth",
+   "frequent": true,
+   "sources": [
+    12,
+    14
+   ]
+  },
+  {
+   "topic": "Brain Drain",
+   "category": "Education & Youth",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    8,
+    13
+   ]
+  },
+  {
+   "topic": "Youth Mental Health",
+   "category": "Education & Youth",
+   "frequent": true,
+   "sources": [
+    8,
+    12,
+    13,
+    14,
+    16
+   ]
+  },
+  {
+   "topic": "Discipline",
+   "category": "Abstract & Philosophical",
+   "frequent": true,
+   "sources": [
+    8,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "topic": "Leadership: Born or Made",
+   "category": "Abstract & Philosophical",
+   "frequent": true,
+   "sources": [
+    8,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "topic": "Hard Work vs Smart Work",
+   "category": "Abstract & Philosophical",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8
+   ]
+  },
+  {
+   "topic": "Failure as a Stepping Stone",
+   "category": "Abstract & Philosophical",
+   "frequent": true,
+   "sources": [
+    8,
+    12,
+    13
+   ]
+  },
+  {
+   "topic": "Time Management",
+   "category": "Abstract & Philosophical",
+   "frequent": true,
+   "sources": [
+    8,
+    13
+   ]
+  },
+  {
+   "topic": "Honesty & Integrity",
+   "category": "Abstract & Philosophical",
+   "frequent": true,
+   "sources": [
+    8,
+    12,
+    13
+   ]
+  },
+  {
+   "topic": "Patriotism",
+   "category": "Abstract & Philosophical",
+   "frequent": false,
+   "sources": [
+    8
+   ]
+  },
+  {
+   "topic": "India in 2047: My Vision",
+   "category": "Abstract & Philosophical",
+   "frequent": true,
+   "sources": [
+    8,
+    13
+   ]
+  },
+  {
+   "topic": "My Mother",
+   "category": "Abstract & Philosophical",
+   "frequent": true,
+   "sources": [
+    0,
+    1,
+    11
+   ]
+  },
+  {
+   "topic": "My Best Friend",
+   "category": "Abstract & Philosophical",
+   "frequent": true,
+   "sources": [
+    2,
+    3,
+    4,
+    5,
+    11
+   ]
+  },
+  {
+   "topic": "My Greatest Achievement",
+   "category": "Abstract & Philosophical",
+   "frequent": false,
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  }
+ ]
+}
